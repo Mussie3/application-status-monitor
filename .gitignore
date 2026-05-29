@@ -1,0 +1,24 @@
+# Secrets and credentials
+.env
+*.env
+cookies.json
+
+# Local runtime state
+state.json
+last_unauth_page.txt
+
+# Persistent browser profile (contains session data)
+chrome-profile/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# macOS
+.DS_Store
